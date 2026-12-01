@@ -17,7 +17,7 @@ glockenspiel, concert drums and timpani), then mixed and mastered like a studio 
 ## ⬇️ Install (2 minutes)
 
 1. Download **[Music-Studio-for-Claude.zip](https://github.com/MoneyMasteryHub/Music-Studio-for-Claude/raw/main/Music-Studio-for-Claude.zip)**.
-2. In Claude: **Settings → Capabilities → Skills → Upload skill** → choose the zip.
+2. In Claude: **Customize → Skills → + → Create skill → Upload a skill** → choose the zip. (If you don't see Skills, turn on **Settings → Capabilities → Create and edit files** first.)
 3. Ask: **"Make me 3 minutes of lo-fi"**. The first time, Claude sets everything up by itself (instruments and
    nature sounds download automatically, about a minute).
 
