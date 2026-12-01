@@ -1,0 +1,70 @@
+{
+ "duration": 60.3,
+ "key": "D",
+ "cues": [
+  {
+   "start": 0,
+   "end": 12.2,
+   "mood": "documentary",
+   "energy": 0.35,
+   "label": "Boston 1659: the ban"
+  },
+  {
+   "start": 12.2,
+   "end": 16.4,
+   "mood": "suspense",
+   "energy": 0.5,
+   "label": "fined five shillings"
+  },
+  {
+   "start": 16.4,
+   "end": 22.9,
+   "mood": "suspense",
+   "energy": 0.7,
+   "label": "Christmas was a crime"
+  },
+  {
+   "start": 22.9,
+   "end": 33.2,
+   "mood": "inspiring",
+   "energy": 0.75,
+   "label": "Today: the whole planet",
+   "hard_in": true
+  },
+  {
+   "start": 33.2,
+   "end": 42.8,
+   "mood": "documentary",
+   "energy": 0.55,
+   "label": "So what happened?"
+  },
+  {
+   "start": 42.8,
+   "end": 51.6,
+   "mood": "quirky",
+   "energy": 0.5,
+   "label": "Santa Claus in a red suit"
+  },
+  {
+   "start": 51.6,
+   "end": 52.15,
+   "mood": "stop",
+   "label": "\"They didn't.\""
+  },
+  {
+   "start": 52.15,
+   "end": 54.4,
+   "mood": "suspense",
+   "energy": 0.4,
+   "label": "it was a myth"
+  },
+  {
+   "start": 54.4,
+   "end": 60.3,
+   "mood": "epic",
+   "energy": 0.9,
+   "label": "TITLE: the entire history of Christmas",
+   "hard_in": true
+  }
+ ]
+}
