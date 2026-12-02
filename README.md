@@ -14,6 +14,8 @@ glockenspiel, concert drums and timpani), then mixed and mastered like a studio 
 🎬 **Free Claude video skills:** [free-claude-video-skills](https://github.com/MoneyMasteryHub/free-claude-video-skills)
 💬 **Telegram:** [t.me/MoneyMasteryhubYT](https://t.me/MoneyMasteryhubYT)
 
+> 📬 **Get the next free skills first:** [join the list here](https://forms.gle/3nUkCcua9qf1TXTcA) (takes 10 seconds). A new free skill is coming every few weeks, and the list hears about each one before anyone else.
+
 ## ⬇️ Install (2 minutes)
 
 1. Download **[Music-Studio-for-Claude.zip](https://github.com/MoneyMasteryHub/Music-Studio-for-Claude/raw/main/Music-Studio-for-Claude.zip)**.
